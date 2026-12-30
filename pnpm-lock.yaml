@@ -29,14 +29,14 @@ importers:
         specifier: ^10.7.1
         version: 10.7.1(postcss@8.5.35)
       axios:
-        specifier: ^1.22.0
-        version: 1.22.0(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)
+        specifier: ^1.23.0
+        version: 1.23.0(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)
       concurrently:
         specifier: ^10.1.0
         version: 10.1.0
       laravel-vite-plugin:
-        specifier: ^3.2.1
-        version: 3.2.1(vite@8.4.4(jiti@1.21.7)(yaml@2.8.3))
+        specifier: ^3.2.2
+        version: 3.2.2(vite@8.4.5(jiti@1.21.7)(yaml@2.8.3))
       postcss:
         specifier: ^8.5.35
         version: 8.5.35
@@ -47,8 +47,8 @@ importers:
         specifier: ^3.4.19
         version: 3.4.19(yaml@2.8.3)
       vite:
-        specifier: ^8.4.4
-        version: 8.4.4(jiti@1.21.7)(yaml@2.8.3)
+        specifier: ^8.4.5
+        version: 8.4.5(jiti@1.21.7)(yaml@2.8.3)
 
 packages:
 
@@ -242,8 +242,8 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   baseline-browser-mapping@2.11.39:
     resolution: {integrity: sha512-Q9buOYhr2ggrEZpImICecZTJHCCd8yXkRUokFlUEQ8uiD6oP82F4W4jWnhOHZYV+wlvrC51V7Wy0ULyWjil5Wg==}
@@ -464,8 +464,8 @@ packages:
     resolution: {integrity: sha512-/imKNG4EbWNrVjoNC/1H5/9GFy+tqjGBHCaSsN+P2RnPqjsLmv6UD3Ej+Kj8nBWaRAwyk7kK5ZUc+OEatnTR3A==}
     hasBin: true
 
-  laravel-vite-plugin@3.2.1:
-    resolution: {integrity: sha512-VqWn6U4YC1zRYVDlR/hu7JHesXqwj+DsEBSlVAe7al1MlAE5aYslyuyYV7v47DCGLGKJZxfbaZnApsIHdYIBJA==}
+  laravel-vite-plugin@3.2.2:
+    resolution: {integrity: sha512-ZZ/VRoS7alivHKw4D8Njy+CZv0HnarXr4uX+Y1sLA+GB3d4799wjTNczrzHQCVVZMwVs20BtG5Cz81/55ShNVw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -789,8 +789,8 @@ packages:
   vite-plugin-full-reload@1.2.0:
     resolution: {integrity: sha512-kz18NW79x0IHbxRSHm0jttP4zoO9P9gXh+n6UTwlNKnviTTEpOlum6oS9SmecrTtSr+muHEn5TUuC75UovQzcA==}
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -985,7 +985,7 @@ snapshots:
       postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  axios@1.22.0(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0):
+  axios@1.23.0(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@11.0.0))
       form-data: 4.0.6
@@ -1201,11 +1201,11 @@ snapshots:
 
   jiti@1.21.7: {}
 
-  laravel-vite-plugin@3.2.1(vite@8.4.4(jiti@1.21.7)(yaml@2.8.3)):
+  laravel-vite-plugin@3.2.2(vite@8.4.5(jiti@1.21.7)(yaml@2.8.3)):
     dependencies:
       picocolors: 1.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(jiti@1.21.7)(yaml@2.8.3)
+      vite: 8.4.5(jiti@1.21.7)(yaml@2.8.3)
       vite-plugin-full-reload: 1.2.0
 
   lightningcss-android-arm64@1.33.0:
@@ -1499,7 +1499,7 @@ snapshots:
       picocolors: 1.1.1
       picomatch: 4.0.7
 
-  vite@8.4.4(jiti@1.21.7)(yaml@2.8.3):
+  vite@8.4.5(jiti@1.21.7)(yaml@2.8.3):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
